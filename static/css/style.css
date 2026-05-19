@@ -1,0 +1,165 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* HERO SECTION */
+
+.hero{
+    background-image: url('../images/banner.jpg');
+    background-size: cover;
+    background-position: center;
+
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+}
+
+.hero::before{
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.6);
+}
+
+.hero-content{
+    position: relative;
+    z-index: 1;
+}
+
+.hero-content h1{
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.hero-content p{
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* FOOD CARDS */
+
+.food-card{
+    transition: 0.3s;
+    margin-bottom: 20px;
+}
+
+.food-card:hover{
+    transform: scale(1.05);
+}
+
+.card img{
+    height: 250px;
+    object-fit: cover;
+}
+.food-card img{
+    height:220px;
+    object-fit:cover;
+}
+/* LOGIN */
+
+.login-container{
+    width: 350px;
+    background: white;
+    padding: 30px;
+    margin: 100px auto;
+
+    border-radius: 10px;
+
+    box-shadow: 0px 0px 10px gray;
+}
+
+.login-container input{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+/* OFFERS SECTION */
+
+.offers-section{
+    background: #111;
+}
+
+.offer-card{
+    background: orange;
+
+    padding: 40px;
+
+    text-align: center;
+
+    border-radius: 15px;
+
+    transition: 0.3s;
+
+    margin-bottom: 20px;
+}
+
+.offer-card:hover{
+    transform: translateY(-10px);
+}
+
+.offer-card h2{
+    font-size: 35px;
+    font-weight: bold;
+}
+/* SEARCH BAR */
+
+#searchInput{
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid orange;
+}
+
+/* FILTER BUTTONS */
+
+.btn-warning{
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-warning:hover{
+    transform: scale(1.05);
+}
+/* BILL BOX */
+
+.bill-box{
+
+    background: #f5f5f5;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    box-shadow: 0px 0px 10px lightgray;
+}
+@media(max-width:768px){
+
+    .hero{
+        height:60vh;
+    }
+
+    .hero-content h1{
+        font-size:28px;
+    }
+
+    .navbar-brand{
+        font-size:28px;
+    }
+
+    .food-card{
+        margin-bottom:20px;
+    }
+
+}
